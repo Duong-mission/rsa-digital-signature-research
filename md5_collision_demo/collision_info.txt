@@ -1,0 +1,2 @@
+Hai tệp PDF có nội dung hiển thị khác nhau nhưng tạo ra cùng giá trị băm MD5.
+Thực nghiệm được sử dụng nhằm minh họa rủi ro bảo mật của thuật toán MD5.
